@@ -1,0 +1,155 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 0,
+    "pending": 0,
+    "failures": 3,
+    "start": "2025-09-23T18:28:35.572Z",
+    "end": "2025-09-23T18:28:44.140Z",
+    "duration": 8568,
+    "testsRegistered": 3,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "0b0835b5-5ef0-4c98-bb29-c4cac1942853",
+      "title": "",
+      "fullFile": "cypress/e2e/login_ddt.cy.js",
+      "file": "cypress/e2e/login_ddt.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "2d806f37-d400-46fa-9e69-e1ad7a796354",
+          "title": "Login Data-Driven en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login test para validUser",
+              "fullTitle": "Login Data-Driven en Demoblaze Login test para validUser",
+              "timedOut": null,
+              "duration": 5563,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const user = this.users[key];\ncy.contains('Log in').click();\ncy.get('#loginusername').clear().type(user.username);\ncy.get('#loginpassword').clear().type(user.password);\nif (type === 'success') {\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n  cy.get('#logInModal').should('not.exist');\n  cy.contains(`Welcome ${user.username}`, {\n    timeout: 10000\n  }).should('be.visible');\n  cy.contains('Log out').click();\n} else {\n  cy.on('window:alert', txt => {\n    const expected = key === 'emptyUser' ? 'Please fill out Username and Password' : 'User does not exist';\n    expect(txt).to.contain(expected);\n  });\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n}",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login_ddt.cy.js:16:28)",
+                "diff": null
+              },
+              "uuid": "77956c24-98b3-4fe8-ac2f-ecd713635c0a",
+              "parentUUID": "2d806f37-d400-46fa-9e69-e1ad7a796354",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login test para invalidUser",
+              "fullTitle": "Login Data-Driven en Demoblaze Login test para invalidUser",
+              "timedOut": null,
+              "duration": 740,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const user = this.users[key];\ncy.contains('Log in').click();\ncy.get('#loginusername').clear().type(user.username);\ncy.get('#loginpassword').clear().type(user.password);\nif (type === 'success') {\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n  cy.get('#logInModal').should('not.exist');\n  cy.contains(`Welcome ${user.username}`, {\n    timeout: 10000\n  }).should('be.visible');\n  cy.contains('Log out').click();\n} else {\n  cy.on('window:alert', txt => {\n    const expected = key === 'emptyUser' ? 'Please fill out Username and Password' : 'User does not exist';\n    expect(txt).to.contain(expected);\n  });\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n}",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'invalidUser')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'invalidUser')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login_ddt.cy.js:14:30)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "f654887f-03a2-44bf-905b-66f4779f7993",
+              "parentUUID": "2d806f37-d400-46fa-9e69-e1ad7a796354",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login test para emptyUser",
+              "fullTitle": "Login Data-Driven en Demoblaze Login test para emptyUser",
+              "timedOut": null,
+              "duration": 668,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const user = this.users[key];\ncy.contains('Log in').click();\ncy.get('#loginusername').clear().type(user.username);\ncy.get('#loginpassword').clear().type(user.password);\nif (type === 'success') {\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n  cy.get('#logInModal').should('not.exist');\n  cy.contains(`Welcome ${user.username}`, {\n    timeout: 10000\n  }).should('be.visible');\n  cy.contains('Log out').click();\n} else {\n  cy.on('window:alert', txt => {\n    const expected = key === 'emptyUser' ? 'Please fill out Username and Password' : 'User does not exist';\n    expect(txt).to.contain(expected);\n  });\n  cy.contains('#logInModal .btn-primary', 'Log in').click();\n}",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'emptyUser')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'emptyUser')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login_ddt.cy.js:14:30)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "fd30ae37-5b44-461e-8e20-4dee69d98843",
+              "parentUUID": "2d806f37-d400-46fa-9e69-e1ad7a796354",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "77956c24-98b3-4fe8-ac2f-ecd713635c0a",
+            "f654887f-03a2-44bf-905b-66f4779f7993",
+            "fd30ae37-5b44-461e-8e20-4dee69d98843"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 6971,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 0,
+    "pending": 0,
+    "failures": 2,
+    "start": "2025-09-09T13:34:20.137Z",
+    "end": "2025-09-09T13:34:35.059Z",
+    "duration": 14922,
+    "testsRegistered": 2,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "b2735075-db84-4e99-97e5-718b6c652c38",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "24908d79-24f6-40d8-8983-1c0d17d30797",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar múltiples productos al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar múltiples productos al carrito",
+              "timedOut": null,
+              "duration": 7929,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.go('back');\ncy.contains('Nokia lumia 1520').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');\ncy.get('.success td').should('contain', 'Nokia lumia 1520');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "3ab38826-305d-4b0d-b644-ed10ff9555da",
+              "parentUUID": "24908d79-24f6-40d8-8983-1c0d17d30797",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que el total se actualiza",
+              "fullTitle": "Carrito de compras en Demoblaze Validar que el total se actualiza",
+              "timedOut": null,
+              "duration": 5154,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('#totalp').should('not.be.empty');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:23:22)",
+                "diff": null
+              },
+              "uuid": "1ba84f35-ecf9-425e-8986-b439cf0d7dbd",
+              "parentUUID": "24908d79-24f6-40d8-8983-1c0d17d30797",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "3ab38826-305d-4b0d-b644-ed10ff9555da",
+            "1ba84f35-ecf9-425e-8986-b439cf0d7dbd"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 13083,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

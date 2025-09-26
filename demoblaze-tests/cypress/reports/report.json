@@ -1,0 +1,2124 @@
+{
+  "stats": {
+    "suites": 23,
+    "tests": 54,
+    "passes": 18,
+    "pending": 0,
+    "failures": 36,
+    "testsRegistered": 54,
+    "passPercent": 33.333333333333336,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2025-09-05T19:27:01.591Z",
+    "end": "2025-09-08T18:16:38.803Z",
+    "duration": 254977212
+  },
+  "results": [
+    {
+      "uuid": "2ac2f213-5a0f-4250-ada0-38ba98c7b963",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "e7f88935-4a76-457f-9882-7adee3c802b9",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Debería iniciar sesión correctamente con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Debería iniciar sesión correctamente con credenciales válidas",
+              "timedOut": null,
+              "duration": 5808,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:5:26)",
+                "diff": null
+              },
+              "uuid": "4d994932-cebc-4c8e-8151-6bee830835fd",
+              "parentUUID": "e7f88935-4a76-457f-9882-7adee3c802b9",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "4d994932-cebc-4c8e-8151-6bee830835fd"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 5808,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "4c9d3dd9-50e0-414e-93a8-a1c814d2844b",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c450cc2d-1a0f-42e9-9b18-ae39b49c8c61",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Debería iniciar sesión correctamente con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Debería iniciar sesión correctamente con credenciales válidas",
+              "timedOut": null,
+              "duration": 6117,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:5:26)",
+                "diff": null
+              },
+              "uuid": "066e457c-9502-4638-944c-98b18d6e9cfb",
+              "parentUUID": "c450cc2d-1a0f-42e9-9b18-ae39b49c8c61",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "066e457c-9502-4638-944c-98b18d6e9cfb"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 6117,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "5799448a-a55d-441b-aa6c-8a0cbf33acad",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "097faa2c-ff78-491b-95b8-e5d0199a6e65",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar un producto al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar un producto al carrito",
+              "timedOut": null,
+              "duration": 5734,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Product added');\n});\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');",
+              "err": {},
+              "uuid": "501d39f8-9de2-4424-bdf8-cccd28fcef0e",
+              "parentUUID": "097faa2c-ff78-491b-95b8-e5d0199a6e65",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Eliminar un producto del carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Eliminar un producto del carrito",
+              "timedOut": null,
+              "duration": 5132,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('.success td a').contains('Delete').click();\ncy.get('.success').should('not.exist');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.success td a`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.success td a`, but never found it.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:20:7)",
+                "diff": null
+              },
+              "uuid": "28fa07b6-d6a8-4e2d-9df2-3e69ef3cd295",
+              "parentUUID": "097faa2c-ff78-491b-95b8-e5d0199a6e65",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "501d39f8-9de2-4424-bdf8-cccd28fcef0e"
+          ],
+          "failures": [
+            "28fa07b6-d6a8-4e2d-9df2-3e69ef3cd295"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 10866,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "6f968aa6-b8d7-4299-8987-71eb8c7a9323",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f8d5eee9-b121-4c90-b3ae-343c2f39aa9a",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login exitoso con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Login exitoso con credenciales válidas",
+              "timedOut": null,
+              "duration": 5662,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:7:26)",
+                "diff": null
+              },
+              "uuid": "9b4deb71-68aa-4686-8479-bf8da77c9159",
+              "parentUUID": "f8d5eee9-b121-4c90-b3ae-343c2f39aa9a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con credenciales inválidas",
+              "fullTitle": "Login en Demoblaze Login fallido con credenciales inválidas",
+              "timedOut": null,
+              "duration": 4816,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_invalido');\ncy.get('#loginpassword').type('clave_mala');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('User does not exist');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:16:26)",
+                "diff": null
+              },
+              "uuid": "23a44e09-5b61-438a-93fd-98f8378ae084",
+              "parentUUID": "f8d5eee9-b121-4c90-b3ae-343c2f39aa9a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con campos vacíos",
+              "fullTitle": "Login en Demoblaze Login fallido con campos vacíos",
+              "timedOut": null,
+              "duration": 5826,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Please fill out Username and Password');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:27:26)",
+                "diff": null
+              },
+              "uuid": "ac9b5a48-61fb-4572-94d4-692bdda51d0c",
+              "parentUUID": "f8d5eee9-b121-4c90-b3ae-343c2f39aa9a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "9b4deb71-68aa-4686-8479-bf8da77c9159",
+            "23a44e09-5b61-438a-93fd-98f8378ae084",
+            "ac9b5a48-61fb-4572-94d4-692bdda51d0c"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 16304,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "58049ae9-be04-4f0e-b01a-2401a56eba7f",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c5fe2a78-56c1-4bed-aa12-af6f965e3650",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Mostrar solo teléfonos en categoría Phones",
+              "fullTitle": "Productos en Demoblaze Mostrar solo teléfonos en categoría Phones",
+              "timedOut": null,
+              "duration": 6221,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Phones').click();\ncy.get('.card-title').each($el => {\n  cy.wrap($el).invoke('text').should('match', /Samsung|Nokia|Sony|HTC|Apple|LG/i);\n});",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected 'Nexus 6' to match /Samsung|Nokia|Sony|HTC|Apple|LG/i",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected 'Nexus 6' to match /Samsung|Nokia|Sony|HTC|Apple|LG/i\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products.cy.js:9:34)\n    at Context.callback (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121784:26)\n    at getRet (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121549:20)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at thenFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121560:66)\n    at yieldItem (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121792:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Object.gotValue (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:6446:18)",
+                "diff": null
+              },
+              "uuid": "58c5eedb-4803-4c75-9647-337e7419242c",
+              "parentUUID": "c5fe2a78-56c1-4bed-aa12-af6f965e3650",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 2206,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');\ncy.get('#more-information').should('exist'); // si existe en la página",
+              "err": {},
+              "uuid": "c4a7fb0c-5d70-423b-9b8e-dace80ebf849",
+              "parentUUID": "c5fe2a78-56c1-4bed-aa12-af6f965e3650",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "c4a7fb0c-5d70-423b-9b8e-dace80ebf849"
+          ],
+          "failures": [
+            "58c5eedb-4803-4c75-9647-337e7419242c"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 8427,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "591b24a7-a2db-46f9-812c-2edb8f0802c0",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase.cy.js",
+      "file": "cypress/e2e/purchase.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "ad9cacf4-ff1e-4419-834e-c1e5dc159f54",
+          "title": "Proceso de compra en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Completar compra con datos válidos",
+              "fullTitle": "Proceso de compra en Demoblaze Completar compra con datos válidos",
+              "timedOut": null,
+              "duration": 4936,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('Matias QA');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('4111111111111111');\ncy.get('#month').type('12');\ncy.get('#year').type('2025');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.contains('Thank you for your purchase!').should('be.visible');\ncy.contains('OK').click();",
+              "err": {},
+              "uuid": "9e9fb869-a4d1-40c6-8e28-f697d3e5042c",
+              "parentUUID": "ad9cacf4-ff1e-4419-834e-c1e5dc159f54",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra sin productos",
+              "fullTitle": "Proceso de compra en Demoblaze Intentar compra sin productos",
+              "timedOut": null,
+              "duration": 4066,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Cart').click();\ncy.contains('Place Order').click();\ncy.get('#name').type('Test User');\ncy.get('#card').type('4111111111111111');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');",
+              "err": {},
+              "uuid": "4a68c192-b833-4faa-9d89-66043bd00cdd",
+              "parentUUID": "ad9cacf4-ff1e-4419-834e-c1e5dc159f54",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "9e9fb869-a4d1-40c6-8e28-f697d3e5042c",
+            "4a68c192-b833-4faa-9d89-66043bd00cdd"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 9002,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "eff8244f-fde1-48b6-ba96-a806d83a555f",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "1d4beec2-7495-4e7d-a5f1-23c12fbe2ba4",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar un producto al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar un producto al carrito",
+              "timedOut": null,
+              "duration": 4829,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Product added');\n});\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');",
+              "err": {},
+              "uuid": "81466d3b-b222-4a9a-a179-1f1a1848554d",
+              "parentUUID": "1d4beec2-7495-4e7d-a5f1-23c12fbe2ba4",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Eliminar un producto del carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Eliminar un producto del carrito",
+              "timedOut": null,
+              "duration": 4915,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('.success td a').contains('Delete').click();\ncy.get('.success').should('not.exist');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.success td a`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.success td a`, but never found it.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:20:7)",
+                "diff": null
+              },
+              "uuid": "37224a78-cc46-4fb3-8e1c-5c764a7280e9",
+              "parentUUID": "1d4beec2-7495-4e7d-a5f1-23c12fbe2ba4",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "81466d3b-b222-4a9a-a179-1f1a1848554d"
+          ],
+          "failures": [
+            "37224a78-cc46-4fb3-8e1c-5c764a7280e9"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 9744,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "3565287b-cf4a-4634-a5fe-e835656c5f4d",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "23487a36-9c7a-4620-8eaa-45e73fe8df13",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login exitoso con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Login exitoso con credenciales válidas",
+              "timedOut": null,
+              "duration": 5472,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:7:26)",
+                "diff": null
+              },
+              "uuid": "33a73468-425f-4132-b0de-5daaf80b0194",
+              "parentUUID": "23487a36-9c7a-4620-8eaa-45e73fe8df13",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con credenciales inválidas",
+              "fullTitle": "Login en Demoblaze Login fallido con credenciales inválidas",
+              "timedOut": null,
+              "duration": 5291,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_invalido');\ncy.get('#loginpassword').type('clave_mala');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('User does not exist');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:16:26)",
+                "diff": null
+              },
+              "uuid": "6ef75c7b-06ef-48e4-99bd-36c842d502b4",
+              "parentUUID": "23487a36-9c7a-4620-8eaa-45e73fe8df13",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con campos vacíos",
+              "fullTitle": "Login en Demoblaze Login fallido con campos vacíos",
+              "timedOut": null,
+              "duration": 5410,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Please fill out Username and Password');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:27:26)",
+                "diff": null
+              },
+              "uuid": "87676e9c-e8ba-4731-9e21-1e44247da15f",
+              "parentUUID": "23487a36-9c7a-4620-8eaa-45e73fe8df13",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "33a73468-425f-4132-b0de-5daaf80b0194",
+            "6ef75c7b-06ef-48e4-99bd-36c842d502b4",
+            "87676e9c-e8ba-4731-9e21-1e44247da15f"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 16173,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "1569f8e4-1c5e-41f2-aa52-b32013c221e1",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "e29e28f8-c423-4072-a7d1-2ab4344ddeca",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Mostrar solo teléfonos en categoría Phones",
+              "fullTitle": "Productos en Demoblaze Mostrar solo teléfonos en categoría Phones",
+              "timedOut": null,
+              "duration": 5961,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Phones').click();\ncy.get('.card-title').each($el => {\n  cy.wrap($el).invoke('text').should('match', /Samsung|Nokia|Sony|HTC|Apple|LG/i);\n});",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected 'Nexus 6' to match /Samsung|Nokia|Sony|HTC|Apple|LG/i",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected 'Nexus 6' to match /Samsung|Nokia|Sony|HTC|Apple|LG/i\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products.cy.js:9:34)\n    at Context.callback (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121784:26)\n    at getRet (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121549:20)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at thenFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121560:66)\n    at yieldItem (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:121792:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Object.gotValue (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:6446:18)",
+                "diff": null
+              },
+              "uuid": "871602a2-6916-4604-b8e0-43eec93f4499",
+              "parentUUID": "e29e28f8-c423-4072-a7d1-2ab4344ddeca",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 2048,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');\ncy.get('#more-information').should('exist'); // si existe en la página",
+              "err": {},
+              "uuid": "25a790ee-5b43-4264-a724-d2a0004cad99",
+              "parentUUID": "e29e28f8-c423-4072-a7d1-2ab4344ddeca",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "25a790ee-5b43-4264-a724-d2a0004cad99"
+          ],
+          "failures": [
+            "871602a2-6916-4604-b8e0-43eec93f4499"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 8009,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "b7bbbb31-3047-4d16-99bb-c9ff33d2e7ff",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase.cy.js",
+      "file": "cypress/e2e/purchase.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "27b02b93-0dbe-4f11-a64e-9b1e0c843b43",
+          "title": "Proceso de compra en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Completar compra con datos válidos",
+              "fullTitle": "Proceso de compra en Demoblaze Completar compra con datos válidos",
+              "timedOut": null,
+              "duration": 5375,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('Matias QA');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('4111111111111111');\ncy.get('#month').type('12');\ncy.get('#year').type('2025');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.contains('Thank you for your purchase!').should('be.visible');\ncy.contains('OK').click();",
+              "err": {},
+              "uuid": "71e21fd4-bee7-4171-bdd2-ac8bbce73272",
+              "parentUUID": "27b02b93-0dbe-4f11-a64e-9b1e0c843b43",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra sin productos",
+              "fullTitle": "Proceso de compra en Demoblaze Intentar compra sin productos",
+              "timedOut": null,
+              "duration": 3794,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Cart').click();\ncy.contains('Place Order').click();\ncy.get('#name').type('Test User');\ncy.get('#card').type('4111111111111111');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');",
+              "err": {},
+              "uuid": "8403d816-5659-4daa-8198-7b3c9cbc4ae4",
+              "parentUUID": "27b02b93-0dbe-4f11-a64e-9b1e0c843b43",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "71e21fd4-bee7-4171-bdd2-ac8bbce73272",
+            "8403d816-5659-4daa-8198-7b3c9cbc4ae4"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 9169,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "1d602586-26bb-40ce-8fdc-9fbf4e2f2b7e",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "95837fbe-602d-4cc5-83b7-6048680c4a0f",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar múltiples productos al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar múltiples productos al carrito",
+              "timedOut": null,
+              "duration": 8376,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.go('back');\ncy.contains('Nokia lumia 1520').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');\ncy.get('.success td').should('contain', 'Nokia lumia 1520');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "bae4b310-1805-4801-87a8-f43f30c6a461",
+              "parentUUID": "95837fbe-602d-4cc5-83b7-6048680c4a0f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que el total se actualiza",
+              "fullTitle": "Carrito de compras en Demoblaze Validar que el total se actualiza",
+              "timedOut": null,
+              "duration": 5196,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('#totalp').should('not.be.empty');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:23:22)",
+                "diff": null
+              },
+              "uuid": "89920642-82dd-40ac-89b6-06fa8b8af5ad",
+              "parentUUID": "95837fbe-602d-4cc5-83b7-6048680c4a0f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "bae4b310-1805-4801-87a8-f43f30c6a461",
+            "89920642-82dd-40ac-89b6-06fa8b8af5ad"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 13572,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "96131121-c1cc-4029-8477-93ce79db71a3",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "02d05a8c-d636-4da7-abdb-3c9b1d72e00f",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login exitoso con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Login exitoso con credenciales válidas",
+              "timedOut": null,
+              "duration": 5631,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');\ncy.contains('Log out').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:7:26)",
+                "diff": null
+              },
+              "uuid": "3b696b46-3611-4446-8fc4-ed2730f79df0",
+              "parentUUID": "02d05a8c-d636-4da7-abdb-3c9b1d72e00f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con credenciales inválidas",
+              "fullTitle": "Login en Demoblaze Login fallido con credenciales inválidas",
+              "timedOut": null,
+              "duration": 4739,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_invalido');\ncy.get('#loginpassword').type('clave_mala');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('User does not exist');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:17:26)",
+                "diff": null
+              },
+              "uuid": "7b2fdd6c-505b-4264-acf7-77ebd0f0716e",
+              "parentUUID": "02d05a8c-d636-4da7-abdb-3c9b1d72e00f",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con campos vacíos",
+              "fullTitle": "Login en Demoblaze Login fallido con campos vacíos",
+              "timedOut": null,
+              "duration": 5457,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Please fill out Username and Password');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:28:26)",
+                "diff": null
+              },
+              "uuid": "be67b997-8cbc-4b11-8b35-c096cd51c839",
+              "parentUUID": "02d05a8c-d636-4da7-abdb-3c9b1d72e00f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "3b696b46-3611-4446-8fc4-ed2730f79df0",
+            "7b2fdd6c-505b-4264-acf7-77ebd0f0716e",
+            "be67b997-8cbc-4b11-8b35-c096cd51c839"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 15827,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "01f6b378-484d-48ac-bcb2-5c265acd39a2",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "3f8d848a-9b9e-4a5a-b476-04be6838cc0d",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Navegar entre categorías",
+              "fullTitle": "Productos en Demoblaze Navegar entre categorías",
+              "timedOut": null,
+              "duration": 5813,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Laptops').click();\ncy.get('.card-title').should('contain', 'Sony vaio');\ncy.contains('Monitors').click();\ncy.get('.card-title').should('contain', 'Apple monitor');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '[ <h4.card-title>, 5 more... ]' to contain 'Apple monitor'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '[ <h4.card-title>, 5 more... ]' to contain 'Apple monitor'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products.cy.js:10:26)",
+                "diff": null
+              },
+              "uuid": "9330371d-5c15-4ae4-9c7c-cf48439dc209",
+              "parentUUID": "3f8d848a-9b9e-4a5a-b476-04be6838cc0d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Paginación de productos",
+              "fullTitle": "Productos en Demoblaze Paginación de productos",
+              "timedOut": null,
+              "duration": 1529,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Next').click();\ncy.get('.card-title').should('exist');\ncy.contains('Previous').click();\ncy.get('.card-title').should('exist');",
+              "err": {
+                "message": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at h.prev (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:7625)\n    at HTMLDivElement.<anonymous> (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11568)\n    at r.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:2715)\n    at r.fn.init.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:1003)\n    at h._jQueryInterface [as carousel] (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11235)\n    at h._dataApiClickHandler (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11859)\n    at HTMLDocument.dispatch (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:10316)\n    at q.handle (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:8343)\n    at sendEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:146217:32)\n    at sendMouseEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:145568:12)",
+                "diff": null
+              },
+              "uuid": "994b72e3-097c-4b5d-a798-9764263b94eb",
+              "parentUUID": "3f8d848a-9b9e-4a5a-b476-04be6838cc0d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 1736,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');",
+              "err": {},
+              "uuid": "fed61a86-de49-4c34-b8a5-dd268e7d36a0",
+              "parentUUID": "3f8d848a-9b9e-4a5a-b476-04be6838cc0d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "fed61a86-de49-4c34-b8a5-dd268e7d36a0"
+          ],
+          "failures": [
+            "9330371d-5c15-4ae4-9c7c-cf48439dc209",
+            "994b72e3-097c-4b5d-a798-9764263b94eb"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 9078,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "af78c390-ecf3-4c47-87b3-40d6365069b2",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase.cy.js",
+      "file": "cypress/e2e/purchase.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "5f7b3514-e8f5-49b9-81c9-d0851a743167",
+          "title": "Proceso de compra en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Completar compra con datos válidos",
+              "fullTitle": "Proceso de compra en Demoblaze Completar compra con datos válidos",
+              "timedOut": null,
+              "duration": 5167,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('Matias QA');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('4111111111111111');\ncy.get('#month').type('12');\ncy.get('#year').type('2025');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.contains('Thank you for your purchase!').should('be.visible');\ncy.get('.confirm').click();",
+              "err": {},
+              "uuid": "f73d311e-ab51-4f22-b6cf-e6a5b860a09f",
+              "parentUUID": "5f7b3514-e8f5-49b9-81c9-d0851a743167",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra con campos vacíos",
+              "fullTitle": "Proceso de compra en Demoblaze Intentar compra con campos vacíos",
+              "timedOut": null,
+              "duration": 6923,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/purchase.cy.js:32:27)",
+                "diff": null
+              },
+              "uuid": "f980259d-fa79-49a4-9809-dea8134b544d",
+              "parentUUID": "5f7b3514-e8f5-49b9-81c9-d0851a743167",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar número de tarjeta en recibo",
+              "fullTitle": "Proceso de compra en Demoblaze Validar número de tarjeta en recibo",
+              "timedOut": null,
+              "duration": 4995,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('QA Test');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('1234567890123456');\ncy.get('#month').type('11');\ncy.get('#year').type('2026');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.get('.lead').invoke('text').should('include', 'Card Number: 1234567890123456');",
+              "err": {},
+              "uuid": "14a36f66-4f7e-4be1-a9a9-ceb03f94dda5",
+              "parentUUID": "5f7b3514-e8f5-49b9-81c9-d0851a743167",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "f73d311e-ab51-4f22-b6cf-e6a5b860a09f",
+            "14a36f66-4f7e-4be1-a9a9-ceb03f94dda5"
+          ],
+          "failures": [
+            "f980259d-fa79-49a4-9809-dea8134b544d"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 17085,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "0dca24c2-c911-4ed3-84b8-a81c662f005c",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "2a8b911e-4794-453d-82c2-ddd39463af1e",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar múltiples productos al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar múltiples productos al carrito",
+              "timedOut": null,
+              "duration": 7623,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.go('back');\ncy.contains('Nokia lumia 1520').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');\ncy.get('.success td').should('contain', 'Nokia lumia 1520');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "afbc4d4e-88b0-460c-aa3d-ccfb97c566c2",
+              "parentUUID": "2a8b911e-4794-453d-82c2-ddd39463af1e",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que el total se actualiza",
+              "fullTitle": "Carrito de compras en Demoblaze Validar que el total se actualiza",
+              "timedOut": null,
+              "duration": 5187,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('#totalp').should('not.be.empty');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:23:22)",
+                "diff": null
+              },
+              "uuid": "41d02238-da38-4095-8111-825bdf1b8ae0",
+              "parentUUID": "2a8b911e-4794-453d-82c2-ddd39463af1e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "afbc4d4e-88b0-460c-aa3d-ccfb97c566c2",
+            "41d02238-da38-4095-8111-825bdf1b8ae0"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 12810,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "53d2dba0-72df-40fe-8372-65703af6d4e9",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "382802fa-c6b2-4989-8315-0f847498c1a7",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login exitoso con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Login exitoso con credenciales válidas",
+              "timedOut": null,
+              "duration": 5733,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');\ncy.contains('Log out').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:7:26)",
+                "diff": null
+              },
+              "uuid": "6d4abbdc-3d2c-413e-acc0-589a5908dfd0",
+              "parentUUID": "382802fa-c6b2-4989-8315-0f847498c1a7",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con credenciales inválidas",
+              "fullTitle": "Login en Demoblaze Login fallido con credenciales inválidas",
+              "timedOut": null,
+              "duration": 4757,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_invalido');\ncy.get('#loginpassword').type('clave_mala');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('User does not exist');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:17:26)",
+                "diff": null
+              },
+              "uuid": "f9ec1ec2-9e09-4dc5-bc0a-46ea918f5986",
+              "parentUUID": "382802fa-c6b2-4989-8315-0f847498c1a7",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con campos vacíos",
+              "fullTitle": "Login en Demoblaze Login fallido con campos vacíos",
+              "timedOut": null,
+              "duration": 5313,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Please fill out Username and Password');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:28:26)",
+                "diff": null
+              },
+              "uuid": "a6ad2bc4-dce6-4584-950c-731589a25f67",
+              "parentUUID": "382802fa-c6b2-4989-8315-0f847498c1a7",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "6d4abbdc-3d2c-413e-acc0-589a5908dfd0",
+            "f9ec1ec2-9e09-4dc5-bc0a-46ea918f5986",
+            "a6ad2bc4-dce6-4584-950c-731589a25f67"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 15803,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "cbeef814-aa1a-44a6-b210-e53ff8270ba1",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "57df501c-554e-4f7e-9847-bd7bbaa55e5d",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Navegar entre categorías",
+              "fullTitle": "Productos en Demoblaze Navegar entre categorías",
+              "timedOut": null,
+              "duration": 5660,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Laptops').click();\ncy.get('.card-title').should('contain', 'Sony vaio');\ncy.contains('Monitors').click();\ncy.get('.card-title').should('contain', 'Apple monitor');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '[ <h4.card-title>, 5 more... ]' to contain 'Apple monitor'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '[ <h4.card-title>, 5 more... ]' to contain 'Apple monitor'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products.cy.js:10:26)",
+                "diff": null
+              },
+              "uuid": "3c08b5ed-fd3c-467e-8619-2a01515de640",
+              "parentUUID": "57df501c-554e-4f7e-9847-bd7bbaa55e5d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Paginación de productos",
+              "fullTitle": "Productos en Demoblaze Paginación de productos",
+              "timedOut": null,
+              "duration": 1437,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Next').click();\ncy.get('.card-title').should('exist');\ncy.contains('Previous').click();\ncy.get('.card-title').should('exist');",
+              "err": {
+                "message": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at h.prev (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:7625)\n    at HTMLDivElement.<anonymous> (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11568)\n    at r.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:2715)\n    at r.fn.init.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:1003)\n    at h._jQueryInterface [as carousel] (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11235)\n    at h._dataApiClickHandler (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11859)\n    at HTMLDocument.dispatch (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:10316)\n    at q.handle (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:8343)\n    at sendEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:146217:32)\n    at sendMouseEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:145568:12)",
+                "diff": null
+              },
+              "uuid": "a9030b39-02ff-4ec7-bd18-e4f457e09e4e",
+              "parentUUID": "57df501c-554e-4f7e-9847-bd7bbaa55e5d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 2012,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');",
+              "err": {},
+              "uuid": "913d2147-1979-48be-bc5d-639c9ddf9fe8",
+              "parentUUID": "57df501c-554e-4f7e-9847-bd7bbaa55e5d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "913d2147-1979-48be-bc5d-639c9ddf9fe8"
+          ],
+          "failures": [
+            "3c08b5ed-fd3c-467e-8619-2a01515de640",
+            "a9030b39-02ff-4ec7-bd18-e4f457e09e4e"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 9109,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "c77e9cba-82eb-4ee8-85a5-6ff567182e6e",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase.cy.js",
+      "file": "cypress/e2e/purchase.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "14bcec2d-fd02-499f-9502-3ea7981b0991",
+          "title": "Proceso de compra en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Completar compra con datos válidos",
+              "fullTitle": "Proceso de compra en Demoblaze Completar compra con datos válidos",
+              "timedOut": null,
+              "duration": 5786,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('Matias QA');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('4111111111111111');\ncy.get('#month').type('12');\ncy.get('#year').type('2025');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.contains('Thank you for your purchase!').should('be.visible');\ncy.get('.confirm').click();",
+              "err": {},
+              "uuid": "7d21c98e-7a50-47eb-8ca2-90aca750dff3",
+              "parentUUID": "14bcec2d-fd02-499f-9502-3ea7981b0991",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra con campos vacíos",
+              "fullTitle": "Proceso de compra en Demoblaze Intentar compra con campos vacíos",
+              "timedOut": null,
+              "duration": 7020,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/purchase.cy.js:32:27)",
+                "diff": null
+              },
+              "uuid": "5f8acb57-b34f-4dcb-bd44-16273db337b2",
+              "parentUUID": "14bcec2d-fd02-499f-9502-3ea7981b0991",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar número de tarjeta en recibo",
+              "fullTitle": "Proceso de compra en Demoblaze Validar número de tarjeta en recibo",
+              "timedOut": null,
+              "duration": 5074,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('QA Test');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('1234567890123456');\ncy.get('#month').type('11');\ncy.get('#year').type('2026');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.get('.lead').invoke('text').should('include', 'Card Number: 1234567890123456');",
+              "err": {},
+              "uuid": "f565b6d6-acfb-456d-9fbf-5447fb513a62",
+              "parentUUID": "14bcec2d-fd02-499f-9502-3ea7981b0991",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "7d21c98e-7a50-47eb-8ca2-90aca750dff3",
+            "f565b6d6-acfb-456d-9fbf-5447fb513a62"
+          ],
+          "failures": [
+            "5f8acb57-b34f-4dcb-bd44-16273db337b2"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 17880,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "b6fca571-de14-4681-bebf-9dc0f97fab9c",
+      "title": "",
+      "fullFile": "cypress/e2e/cart.cy.js",
+      "file": "cypress/e2e/cart.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "37b529d5-992a-4486-a097-9778036446ea",
+          "title": "Carrito de compras en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Agregar múltiples productos al carrito",
+              "fullTitle": "Carrito de compras en Demoblaze Agregar múltiples productos al carrito",
+              "timedOut": null,
+              "duration": 8492,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.go('back');\ncy.contains('Nokia lumia 1520').click();\ncy.contains('Add to cart').click();\ncy.on('window:alert', () => true);\ncy.contains('Cart').click();\ncy.get('.success td').should('contain', 'Samsung galaxy s6');\ncy.get('.success td').should('contain', 'Nokia lumia 1520');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Nokia lumia 1520' but never did.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "69780649-a25f-48b8-b9a5-033152b357a2",
+              "parentUUID": "37b529d5-992a-4486-a097-9778036446ea",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar que el total se actualiza",
+              "fullTitle": "Carrito de compras en Demoblaze Validar que el total se actualiza",
+              "timedOut": null,
+              "duration": 5180,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Cart').click();\ncy.get('#totalp').should('not.be.empty');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<h3#totalp.panel-title>' not to be 'empty'\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/cart.cy.js:23:22)",
+                "diff": null
+              },
+              "uuid": "8f0b2387-312b-4c48-a335-5496cf6abd60",
+              "parentUUID": "37b529d5-992a-4486-a097-9778036446ea",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "69780649-a25f-48b8-b9a5-033152b357a2",
+            "8f0b2387-312b-4c48-a335-5496cf6abd60"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 13672,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "61a8df23-d4ad-4b80-ad7e-20abb18c882a",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "d1294ec9-f35f-4a01-b517-f1445dd154ec",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login exitoso con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Login exitoso con credenciales válidas",
+              "timedOut": null,
+              "duration": 5384,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');\ncy.contains('Log out').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:7:26)",
+                "diff": null
+              },
+              "uuid": "11b7b110-bc26-429b-9d7a-f4023be2442c",
+              "parentUUID": "d1294ec9-f35f-4a01-b517-f1445dd154ec",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con credenciales inválidas",
+              "fullTitle": "Login en Demoblaze Login fallido con credenciales inválidas",
+              "timedOut": null,
+              "duration": 4740,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_invalido');\ncy.get('#loginpassword').type('clave_mala');\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('User does not exist');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:17:26)",
+                "diff": null
+              },
+              "uuid": "4962a529-f4a5-4b65-abac-c011497fb98f",
+              "parentUUID": "d1294ec9-f35f-4a01-b517-f1445dd154ec",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login fallido con campos vacíos",
+              "fullTitle": "Login en Demoblaze Login fallido con campos vacíos",
+              "timedOut": null,
+              "duration": 5092,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Log in').click();\ncy.contains('#logInModal .btn-primary', 'Log in').click();\ncy.on('window:alert', txt => {\n  expect(txt).to.contain('Please fill out Username and Password');\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:28:26)",
+                "diff": null
+              },
+              "uuid": "30c0854d-e398-45a0-95a8-c47f4fc96882",
+              "parentUUID": "d1294ec9-f35f-4a01-b517-f1445dd154ec",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "11b7b110-bc26-429b-9d7a-f4023be2442c",
+            "4962a529-f4a5-4b65-abac-c011497fb98f",
+            "30c0854d-e398-45a0-95a8-c47f4fc96882"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 15216,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "ceb187c4-031e-497d-809c-d5153067a099",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "979ed6e4-ac89-4975-9e0c-af860a1a129a",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Navegar entre categorías",
+              "fullTitle": "Productos en Demoblaze Navegar entre categorías",
+              "timedOut": null,
+              "duration": 1776,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Laptops').click();\ncy.get('.card-title').should('contain', 'Sony vaio');\ncy.contains('Monitors').click();\ncy.get('.card-title').should('contain', 'Apple monitor');",
+              "err": {},
+              "uuid": "b74b157c-e113-472b-b4cb-08af340f374a",
+              "parentUUID": "979ed6e4-ac89-4975-9e0c-af860a1a129a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Paginación de productos",
+              "fullTitle": "Productos en Demoblaze Paginación de productos",
+              "timedOut": null,
+              "duration": 1264,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Next').click();\ncy.get('.card-title').should('exist');\ncy.contains('Previous').click();\ncy.get('.card-title').should('exist');",
+              "err": {
+                "message": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at h.prev (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:7625)\n    at HTMLDivElement.<anonymous> (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11568)\n    at r.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:2715)\n    at r.fn.init.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:1003)\n    at h._jQueryInterface [as carousel] (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11235)\n    at h._dataApiClickHandler (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11859)\n    at HTMLDocument.dispatch (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:10316)\n    at q.handle (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:8343)\n    at sendEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:146217:32)\n    at sendMouseEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:145568:12)",
+                "diff": null
+              },
+              "uuid": "9d0331cf-a2b1-4ef0-8136-06d4b330197a",
+              "parentUUID": "979ed6e4-ac89-4975-9e0c-af860a1a129a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 1806,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');",
+              "err": {},
+              "uuid": "a0c27d73-8bfc-4ec6-964a-f48734054743",
+              "parentUUID": "979ed6e4-ac89-4975-9e0c-af860a1a129a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "b74b157c-e113-472b-b4cb-08af340f374a",
+            "a0c27d73-8bfc-4ec6-964a-f48734054743"
+          ],
+          "failures": [
+            "9d0331cf-a2b1-4ef0-8136-06d4b330197a"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 4846,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "66132601-323c-4bf6-b076-d004eb6cfedc",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase.cy.js",
+      "file": "cypress/e2e/purchase.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f7f3e38e-da26-4376-9ba6-d8cb87213b24",
+          "title": "Proceso de compra en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Completar compra con datos válidos",
+              "fullTitle": "Proceso de compra en Demoblaze Completar compra con datos válidos",
+              "timedOut": null,
+              "duration": 5076,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('Matias QA');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('4111111111111111');\ncy.get('#month').type('12');\ncy.get('#year').type('2025');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.contains('Thank you for your purchase!').should('be.visible');\ncy.get('.confirm').click();",
+              "err": {},
+              "uuid": "18cc6f7a-9772-4823-8c07-414bd3c88e03",
+              "parentUUID": "f7f3e38e-da26-4376-9ba6-d8cb87213b24",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra con campos vacíos",
+              "fullTitle": "Proceso de compra en Demoblaze Intentar compra con campos vacíos",
+              "timedOut": null,
+              "duration": 7043,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.sweet-alert`, but never found it.\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/purchase.cy.js:32:27)",
+                "diff": null
+              },
+              "uuid": "6e52b18e-a57a-4449-b971-5757ffb420cf",
+              "parentUUID": "f7f3e38e-da26-4376-9ba6-d8cb87213b24",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Validar número de tarjeta en recibo",
+              "fullTitle": "Proceso de compra en Demoblaze Validar número de tarjeta en recibo",
+              "timedOut": null,
+              "duration": 4861,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Place Order').click();\ncy.get('#name').type('QA Test');\ncy.get('#country').type('Chile');\ncy.get('#city').type('Santiago');\ncy.get('#card').type('1234567890123456');\ncy.get('#month').type('11');\ncy.get('#year').type('2026');\ncy.contains('Purchase').click();\ncy.get('.sweet-alert').should('be.visible');\ncy.get('.lead').invoke('text').should('include', 'Card Number: 1234567890123456');",
+              "err": {},
+              "uuid": "775ca5c4-0161-4ddb-981b-aa5a0b3d01ef",
+              "parentUUID": "f7f3e38e-da26-4376-9ba6-d8cb87213b24",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "18cc6f7a-9772-4823-8c07-414bd3c88e03",
+            "775ca5c4-0161-4ddb-981b-aa5a0b3d01ef"
+          ],
+          "failures": [
+            "6e52b18e-a57a-4449-b971-5757ffb420cf"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 16980,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "6b56e935-9ad3-49ff-a4b7-f51348ce34db",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "ae2aea46-5fb2-4842-ab3d-12e6783629a9",
+          "title": "Login en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Debería iniciar sesión correctamente con credenciales válidas",
+              "fullTitle": "Login en Demoblaze Debería iniciar sesión correctamente con credenciales válidas",
+              "timedOut": null,
+              "duration": 5826,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.demoblaze.com/');\ncy.contains('Log in').click();\ncy.get('#loginusername').type('usuario_demo');\ncy.get('#loginpassword').type('password_demo');\ncy.contains('Log in').click();\ncy.contains('Welcome usuario_demo').should('be.visible');",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is not visible:\n\n`<h5 class=\"modal-title\" id=\"logInModalLabel\">Log in</h5>`\n\nThis element `<h5#logInModalLabel.modal-title>` is not visible because its parent `<div#logInModal.modal.fade>` has CSS property: `display: none`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at runVisibilityCheck (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148354:58)\n    at Object.isStrictlyVisible (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:148368:10)\n    at runAllChecks (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114549:26)\n    at retryActionability (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:114617:16)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147181:68)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:147122:14)\n    at tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:5420:46)\nFrom Your Spec Code:\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/login.cy.js:5:26)",
+                "diff": null
+              },
+              "uuid": "951f937d-d9c4-4c75-bf8b-291ecee87888",
+              "parentUUID": "ae2aea46-5fb2-4842-ab3d-12e6783629a9",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "951f937d-d9c4-4c75-bf8b-291ecee87888"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 5826,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

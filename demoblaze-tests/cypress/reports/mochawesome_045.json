@@ -1,0 +1,221 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 6,
+    "passes": 1,
+    "pending": 0,
+    "failures": 5,
+    "start": "2025-09-23T18:28:46.964Z",
+    "end": "2025-09-23T18:28:53.904Z",
+    "duration": 6940,
+    "testsRegistered": 6,
+    "passPercent": 16.666666666666664,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "1a953efe-3c83-4214-b75c-3fee616ba287",
+      "title": "",
+      "fullFile": "cypress/e2e/products_ddt.cy.js",
+      "file": "cypress/e2e/products_ddt.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c742aac5-340f-41d2-ad03-49b6708706f1",
+          "title": "Productos Data-Driven en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Navegar y validar categoría Phones",
+              "fullTitle": "Productos Data-Driven en Demoblaze Navegar y validar categoría Phones",
+              "timedOut": null,
+              "duration": 1333,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(category).click();\ncy.get('.card-title').should('contain', this.products[key][0]);",
+              "err": {},
+              "uuid": "ee784024-1f1f-437d-bfec-6e7fcc55040c",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto de Phones",
+              "fullTitle": "Productos Data-Driven en Demoblaze Ver detalle de un producto de Phones",
+              "timedOut": null,
+              "duration": 813,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(this.products[key][0]).click();\ncy.get('.name').should('contain', this.products[key][0]);\ncy.get('.price-container').should('be.visible');",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'phones')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'phones')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products_ddt.cy.js:19:32)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "4017210f-0443-4b34-8c68-52fa7ef913b4",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Navegar y validar categoría Laptops",
+              "fullTitle": "Productos Data-Driven en Demoblaze Navegar y validar categoría Laptops",
+              "timedOut": null,
+              "duration": 800,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(category).click();\ncy.get('.card-title').should('contain', this.products[key][0]);",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'laptops')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'laptops')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products_ddt.cy.js:15:60)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "e2f1945c-7bf8-4795-8269-87649e7e2812",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto de Laptops",
+              "fullTitle": "Productos Data-Driven en Demoblaze Ver detalle de un producto de Laptops",
+              "timedOut": null,
+              "duration": 761,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(this.products[key][0]).click();\ncy.get('.name').should('contain', this.products[key][0]);\ncy.get('.price-container').should('be.visible');",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'laptops')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'laptops')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products_ddt.cy.js:19:32)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "e7b2d270-ac23-4b9a-a89d-9a22cc3e2014",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Navegar y validar categoría Monitors",
+              "fullTitle": "Productos Data-Driven en Demoblaze Navegar y validar categoría Monitors",
+              "timedOut": null,
+              "duration": 856,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(category).click();\ncy.get('.card-title').should('contain', this.products[key][0]);",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'monitors')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'monitors')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products_ddt.cy.js:15:60)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "6dca159f-9723-4339-a33a-9d5a7937436c",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto de Monitors",
+              "fullTitle": "Productos Data-Driven en Demoblaze Ver detalle de un producto de Monitors",
+              "timedOut": null,
+              "duration": 717,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains(this.products[key][0]).click();\ncy.get('.name').should('contain', this.products[key][0]);\ncy.get('.price-container').should('be.visible');",
+              "err": {
+                "message": "TypeError: Cannot read properties of undefined (reading 'monitors')",
+                "estack": "TypeError: Cannot read properties of undefined (reading 'monitors')\n    at Context.eval (webpack://demoblaze-tests/./cypress/e2e/products_ddt.cy.js:19:32)\n    at runnable.fn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:141784:19)\n    at callFn (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160853:21)\n    at Runnable.run (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:160840:7)\n    at <unknown> (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:166935:30)\n    at PassThroughHandlerContext.finallyHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "7a35a373-6901-44a5-8758-c08cb4eec3d5",
+              "parentUUID": "c742aac5-340f-41d2-ad03-49b6708706f1",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "ee784024-1f1f-437d-bfec-6e7fcc55040c"
+          ],
+          "failures": [
+            "4017210f-0443-4b34-8c68-52fa7ef913b4",
+            "e2f1945c-7bf8-4795-8269-87649e7e2812",
+            "e7b2d270-ac23-4b9a-a89d-9a22cc3e2014",
+            "6dca159f-9723-4339-a33a-9d5a7937436c",
+            "7a35a373-6901-44a5-8758-c08cb4eec3d5"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 5280,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

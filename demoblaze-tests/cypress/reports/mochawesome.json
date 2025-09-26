@@ -1,0 +1,125 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-09-24T13:40:21.113Z",
+    "end": "2025-09-24T13:40:29.301Z",
+    "duration": 8188,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "e1644864-0406-4760-9c2b-72a866ad39a8",
+      "title": "",
+      "fullFile": "cypress/e2e/purchase_ddt.cy.js",
+      "file": "cypress/e2e/purchase_ddt.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "cf8882f0-5734-40ac-874f-87da957967dc",
+          "title": "Compra Data-Driven en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Compra con datos válidos",
+              "fullTitle": "Compra Data-Driven en Demoblaze Compra con datos válidos",
+              "timedOut": null,
+              "duration": 4901,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_PurchasePage.default.clickPlaceOrder();\n_PurchasePage.default.fillPurchaseForm(purchaseData.buyer);\n_PurchasePage.default.clickPurchase();\n_PurchasePage.default.verifySuccessfulPurchase();",
+              "err": {},
+              "uuid": "8b88f7a2-44f8-4810-b3b3-25363a8aa4a6",
+              "parentUUID": "cf8882f0-5734-40ac-874f-87da957967dc",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Intentar compra con campos vacíos",
+              "fullTitle": "Compra Data-Driven en Demoblaze Intentar compra con campos vacíos",
+              "timedOut": null,
+              "duration": 3212,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_PurchasePage.default.clickPlaceOrder();\n_PurchasePage.default.fillPurchaseForm(purchaseData.emptyBuyer);\n_PurchasePage.default.clickPurchase();\n_PurchasePage.default.verifyPurchaseAlert();",
+              "err": {},
+              "uuid": "d3f07ec2-4a09-4b52-bf74-16c415aaec88",
+              "parentUUID": "cf8882f0-5734-40ac-874f-87da957967dc",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "8b88f7a2-44f8-4810-b3b3-25363a8aa4a6",
+            "d3f07ec2-4a09-4b52-bf74-16c415aaec88"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 8113,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": true,
+        "html": true,
+        "json": true,
+        "mergePaths": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

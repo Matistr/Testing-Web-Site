@@ -1,0 +1,148 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 2,
+    "pending": 0,
+    "failures": 1,
+    "start": "2025-09-09T15:21:44.725Z",
+    "end": "2025-09-09T15:21:52.062Z",
+    "duration": 7337,
+    "testsRegistered": 3,
+    "passPercent": 66.66666666666666,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "dc9ad9ab-7036-4b65-8ae9-e32fe7e10b3a",
+      "title": "",
+      "fullFile": "cypress/e2e/products.cy.js",
+      "file": "cypress/e2e/products.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f4a875f8-d4a5-4538-aab2-82cd70068f5d",
+          "title": "Productos en Demoblaze",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Navegar entre categorías",
+              "fullTitle": "Productos en Demoblaze Navegar entre categorías",
+              "timedOut": null,
+              "duration": 1756,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Laptops').click();\ncy.get('.card-title').should('contain', 'Sony vaio');\ncy.contains('Monitors').click();\ncy.get('.card-title').should('contain', 'Apple monitor');",
+              "err": {},
+              "uuid": "cff60458-7fb6-43f4-96f2-32a366e21fc2",
+              "parentUUID": "f4a875f8-d4a5-4538-aab2-82cd70068f5d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Paginación de productos",
+              "fullTitle": "Productos en Demoblaze Paginación de productos",
+              "timedOut": null,
+              "duration": 1987,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Next').click();\ncy.get('.card-title').should('exist');\ncy.contains('Previous').click();\ncy.get('.card-title').should('exist');",
+              "err": {
+                "message": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application",
+                "estack": "Error: The following error originated from your application code, not from Cypress.\n\n  > Carousel is sliding\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application\n    at h.prev (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:7625)\n    at HTMLDivElement.<anonymous> (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11568)\n    at r.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:2715)\n    at r.fn.init.each (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:2:1003)\n    at h._jQueryInterface [as carousel] (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11235)\n    at h._dataApiClickHandler (https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js:6:11859)\n    at HTMLDocument.dispatch (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:10316)\n    at q.handle (https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js:3:8343)\n    at sendEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:146217:32)\n    at sendMouseEvent (https://www.demoblaze.com/__cypress/runner/cypress_runner.js:145568:12)",
+                "diff": null
+              },
+              "uuid": "50212e51-c33d-4bdd-a24c-40b12af1b8a6",
+              "parentUUID": "f4a875f8-d4a5-4538-aab2-82cd70068f5d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ver detalle de un producto",
+              "fullTitle": "Productos en Demoblaze Ver detalle de un producto",
+              "timedOut": null,
+              "duration": 1868,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('Samsung galaxy s6').click();\ncy.get('.name').should('contain', 'Samsung galaxy s6');\ncy.get('.price-container').should('be.visible');",
+              "err": {},
+              "uuid": "3d1f1292-c0cd-40ab-8708-64d6d7b34751",
+              "parentUUID": "f4a875f8-d4a5-4538-aab2-82cd70068f5d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "cff60458-7fb6-43f4-96f2-32a366e21fc2",
+            "3d1f1292-c0cd-40ab-8708-64d6d7b34751"
+          ],
+          "failures": [
+            "50212e51-c33d-4bdd-a24c-40b12af1b8a6"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 5611,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

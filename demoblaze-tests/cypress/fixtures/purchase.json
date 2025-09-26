@@ -1,0 +1,18 @@
+{
+  "buyer": {
+    "name": "Matias QA",
+    "country": "Chile",
+    "city": "Santiago",
+    "card": "4111111111111111",
+    "month": "12",
+    "year": "2025"
+  },
+  "emptyBuyer": {
+    "name": "",
+    "country": "",
+    "city": "",
+    "card": "",
+    "month": "",
+    "year": ""
+  }
+}
